@@ -310,6 +310,9 @@ button { color: inherit; }
 .timeline-card h4 { margin: 5px 0 0; color: var(--muted); font-size: .9rem; font-weight: 650; }
 .timeline-card p { margin: 13px 0 0; color: var(--muted); font-size: .9rem; }
 .timeline-card ul { margin: 13px 0 0; padding-left: 18px; color: var(--muted); font-size: .86rem; }
+.timeline-company { display: flex; align-items: center; gap: 12px; }
+.timeline-company + .timeline-company { margin-top: 8px; }
+.company-logo { width: 32px; height: 32px; object-fit: contain; border-radius: 6px; background: rgba(255, 255, 255, 0.08); padding: 4px; flex-shrink: 0; }
 
 .page-hero { padding: 88px 0 60px; }
 .page-hero-grid { display: grid; grid-template-columns: 1fr .5fr; gap: 40px; align-items: end; }
